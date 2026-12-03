@@ -6,80 +6,20 @@
   <img src="https://raw.githubusercontent.com/tju-tomorrow/Image/main/img/WechatIMG412.jpg" alt="profile banner" width="15%">
 </div>
 
-### 📊 Weekly Development Breakdown
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-464%20hrs%2053%20mins-blue?style=flat)
+### 📊 GitHub Stats
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-167%20hrs%2043%20mins-blue?style=flat)
+<div align="center">
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tju-tomorrow&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=45,2a1b3d,1a0f2e&title_color=ffb3d9&text_color=ffd6e8&icon_color=c084fc" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tju-tomorrow&layout=compact&hide_border=true&border_radius=16&bg_color=45,2a1b3d,1a0f2e&title_color=ffb3d9&text_color=ffd6e8&icon_color=c084fc" alt="Top Languages" />
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.16%20million%20lines%20of%20code-blue?style=flat)
+</div>
 
-**🐱 My GitHub Data** 
+<div align="center">
 
-> 📦 ? Used in GitHub's Storage 
- > 
-> 🏆 1,606 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 27 Public Repositories 
- > 
-> 🔑 0 Private Repositories 
- > 
-**I'm a Night 🦉** 
+  <img src="https://streak-stats.demolab.com?user=tju-tomorrow&hide_border=true&border_radius=16&locale=zh&background=1A0F2E&stroke=C084FC&ring=FF8FAB&fire=FF5C8A&currStreakLabel=FF8FAB&currStreakNum=FFD6E8&sideNums=FFB3D9&sideLabels=FFD6E8&dates=C0A8D9" alt="GitHub Streak" />
 
-```text
-🌞 Morning                131 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
-🌆 Daytime                726 commits         ███████░░░░░░░░░░░░░░░░░░   26.91 % 
-🌃 Evening                790 commits         ███████░░░░░░░░░░░░░░░░░░   29.28 % 
-🌙 Night                  1051 commits        ██████████░░░░░░░░░░░░░░░   38.95 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   361 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-Tuesday                  292 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
-Wednesday                261 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-Thursday                 302 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
-Friday                   414 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
-Saturday                 654 commits         ██████░░░░░░░░░░░░░░░░░░░   24.24 % 
-Sunday                   414 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   13 repos            ████████░░░░░░░░░░░░░░░░░   30.95 % 
-TypeScript               7 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-JavaScript               7 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-C                        4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-Java                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-```
-
-
-
-
- Last Updated on 01/11/2026 05:29:54 UTC
-<!--END_SECTION:waka-->
+</div>
 
 ### 🚀 Quick Facts
 
